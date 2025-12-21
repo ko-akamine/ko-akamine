@@ -13,7 +13,7 @@
 
 - 🎓 **B1 Physics Student** at Kumamoto University
 - 🧠 **Interests**: The intersection of Condensed Matter, Neuroscience, and Information Science
-- 🌱 **Currently Learning**: Python, Numerical Simulation, Ising Model
+- 🌱 **Currently Learning**: Python, Numerical Simulation, Ising Model, Deep Learning
 - 📫 **How to reach me**: koakamine.sci@outlook.com
 - ⚡ **Fun fact**: Fascinated by the concept of "Universality" in nature!
 
